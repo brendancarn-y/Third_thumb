@@ -30,17 +30,16 @@ Targets: hold an apple and support real weight; no false triggering while walkin
   - No primary-source drawing for tab spacing, ear height or shaft offset. Measure on arrival.
   - Horn bolt circle is likely 14 mm diameter. Transfer holes from the real horn, not the listing.
 
-## Spool sizing (working numbers, Brendan to confirm)
-- Travel $L = r\theta$, stall tension $T = \tau / r$. Design max travel: about 70 mm (double the stock measurement, as an absolute ceiling).
-- **Proposed effective radius 15 mm** (line centreline). That gives 63 mm at 240° and 71 mm at 270°, with 185 to 220 N stall tension. Limit rotation in code for less travel.
-- Under one wrap ($2\pi \times 15 = 94$ mm), so the line never stacks: shallow groove plus a solid anchor.
-- About a 30 mm groove root and 34 mm flanges. This needs **at least 35 mm bar**. Shops in Canada often stock imperial: 1.25" (31.75 mm) is too small, 1.5" (38.1 mm) works.
-- **Line must not be the weak link.** Current line: Red Wolf, labelled 30 lb (about 133 N), which is below stall tension even before knot losses. Get line rated well above 50 lb (about 220 N) after knot loss.
+## Spool (drawn, see cad/spool/SPOOL_SPEC.md)
+- **Two grooves, wound opposite:** a close line and an open line. One servo drives the thumb both ways (antagonist pair), so return doesn't rely on TPU stiffness alone. The open line needs give (elastic section or the tensioner) for travel mismatch.
+- Effective radius 15 mm on both. Design max travel about 70 mm (2x stock, also covers a new base joint). That gives 63 mm at 240° and 71 mm at 270°, 185 to 220 N stall tension. Under one wrap. Limit rotation in code for less travel. Grip is tuned in the printed thumb (tendon moment arm at each joint), not on the spool.
+- Ø34 flanges, Ø29.5 groove roots, 11 mm wide, Ø20.1 horn pocket. **Needs ≥35 mm bar** (1.5" works; 1.25" is too small).
+- **Line must not be the weak link.** Current Red Wolf 30 lb (about 133 N) is below stall tension. Get braid rated at least 80 lb.
 
 ## Critical path: lathe time, early January (Jan 4 to 7)
 - Shop: Argyle Secondary, North Vancouver, supervised by Bryan Taylor (by text). He agreed in principle. Exact day and available bar sizes still to confirm.
 - Brendan is rusty and wants a refresher. He'll bring finished drawings and pay for stock.
-- Next: confirm spool numbers, measure the servo and horn when they arrive, draw the spool and tensioner.
+- Next: measure the servo and horn when they arrive and finalize the spool drawing. Draw the line guide and the tensioner.
 
 ## Electronics (Magnus; specs drafted, parts not chosen)
 - Power: LiPo with XT30 or XT60, fuse, switch and star ground on the main plate. Buck: 9 to 12.6 V in, 7.0 V out (6.8 to 7.2 V adjustable), at least 5 A labelled (3.5 A real continuous), short-circuit and thermal protection.
