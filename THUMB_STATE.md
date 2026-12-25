@@ -1,5 +1,5 @@
 # Third Thumb: Project State
-Last updated: Dec 20 2026
+Last updated: Dec 25 2026
 
 This file is the source of truth for the project. At the end of a working session, ask Claude to rewrite it with the changes folded in and commit it to this repo.
 
@@ -30,14 +30,14 @@ Targets: hold an apple and support real weight; no false triggering while walkin
   - No primary-source drawing for tab spacing, ear height or shaft offset. Measure on arrival.
   - Horn bolt circle is likely 14 mm diameter. Transfer holes from the real horn, not the listing.
 
-## Spool (drawn, see cad/spool/SPOOL_SPEC.md)
-- **Two grooves, wound opposite:** a close line and an open line. One servo drives the thumb both ways (antagonist pair), so return doesn't rely on TPU stiffness alone. The open line needs give (elastic section or the tensioner) for travel mismatch.
-- Effective radius 15 mm on both. Design max travel about 70 mm (2x stock, also covers a new base joint). That gives 63 mm at 240° and 71 mm at 270°, 185 to 220 N stall tension. Under one wrap. Limit rotation in code for less travel. Grip is tuned in the printed thumb (tendon moment arm at each joint), not on the spool.
-- Ø34 flanges, Ø29.5 groove roots, 11 mm wide, Ø20.1 horn pocket. **Needs ≥35 mm bar** (1.5" works; 1.25" is too small).
+## Spool (drafts in cad/spool/)
+- **One groove is the current preference** (SPOOL_SPEC_1groove.md, 7.5 mm wide). The printed thumb reopens on its own with one line in a hand test (Dec 25). Not yet tested with servo or sleeve friction. Fallback if it won't fully reopen: an elastic along the back of the thumb. The two-groove antagonist version (SPOOL_SPEC_2groove.md, 11 mm) is kept but not planned; its opening line also had about 30 mm of slack at full close.
+- Effective radius 15 mm. Design max travel about 70 mm (2x stock, covers the base joint). That gives 63 mm at 240° and 71 mm at 270°, 185 to 220 N stall tension. Under one wrap. Limit rotation in code for less travel. Grip is tuned in the printed thumb (tendon moment arm at each joint), not on the spool.
+- Ø34 flanges, Ø29.5 groove root, Ø6.5 bore. Horn pocket (Ø20.1 x 1.0), bolt circle and bolt length stay provisional until the horn is measured. **Needs ≥35 mm bar** (1.5" works; 1.25" is too small).
 - **Line must not be the weak link.** Current Red Wolf 30 lb (about 133 N) is below stall tension. Get braid rated at least 80 lb.
 
 ## Critical path: lathe time, early January (Jan 4 to 7)
-- Shop: Argyle Secondary, North Vancouver, supervised by Bryan Taylor (by text). He agreed in principle. Exact day and available bar sizes still to confirm.
+- Shop: Argyle Secondary, North Vancouver, supervised by Bryan Taylor (by text). Any day Jan 4 to 7 works. He doesn't know what bar stock the shop has; Edgar would know better. Bring your own ≥35 mm bar if unsure.
 - Brendan is rusty and wants a refresher. He'll bring finished drawings and pay for stock.
 - Next: measure the servo and horn when they arrive and finalize the spool drawing. Draw the line guide and the tensioner.
 

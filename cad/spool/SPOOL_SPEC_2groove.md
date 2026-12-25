@@ -1,6 +1,8 @@
-# Spool spec (draft, Dec 20 2026)
+# Spool spec, two grooves (fallback, Dec 20 2026)
 
-![Section](spool_section.svg)
+Kept in case the thumb does not reopen on its own. The current preference is one groove: see SPOOL_SPEC_1groove.md.
+
+![Section](spool_section_2groove.svg)
 
 One aluminum spool, bolted to a 25T 20 mm disc horn on the DS3235SG 270°. Two grooves wound in opposite directions: the **close** line (flexes the thumb) and the **open** line (pulls it back straight). As the servo turns, one winds in while the other pays out.
 
