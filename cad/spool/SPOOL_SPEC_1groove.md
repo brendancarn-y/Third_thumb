@@ -32,7 +32,8 @@ The two faces must be parallel within about 0.05 mm, or the spool wobbles on the
 ## Measure before cutting (servo and horns not here yet)
 1. Horn OD and thickness, bolt circle, and whether the centre screw head stands proud of the horn face.
 2. Depth of the horn's threaded holes, which sets the bolt length.
-3. Diameter of the line actually bought. If it's not about 0.5 mm, change the groove root so that root/2 + line/2 = 15.
+3. How far the horn's centre screw head stands above the horn face. It must be at most 2.0 mm, or it covers the anchor hole and leaves no room for the knot.
+4. Diameter of the line actually bought. If it's not about 0.5 mm, change the groove root so that root/2 + line/2 = 15.
 
 If the horn hasn't arrived by the lathe day, turn everything except the pocket: leave the horn face flat and bore the pocket in a second setup later. The pocket is a shallow bore, so any lathe works, or drop it and centre on the bolts alone (about ±0.2 mm runout).
 
@@ -46,7 +47,7 @@ If the horn hasn't arrived by the lathe day, turn everything except the pocket: 
 
 **Drill press:**
 6. Seat the horn in the pocket, clamp, spot all 4 holes through it. Drill Ø3.4, counterbore Ø6.0 x 3.2 from the outer face.
-7. Drill the Ø1.5 anchor hole. Its angle relative to the bolt holes doesn't matter: set servo zero in code so the line starts with a short wrap at thumb-open.
+7. Drill the Ø1.5 anchor hole **midway between two bolt holes (45°)**. It passes at the same depth as the Ø3.4 holes, so within about 32° of a bolt it breaks into that hole; at 45° it leaves 1.2 mm of wall to the counterbores. Set servo zero in code so the line starts with a short wrap at thumb-open.
 
 **Stock:** about 30 mm of bar per spool including grip and parting. Ask for 80 to 100 mm of 1.5" (or ≥35 mm) bar, enough for a spare.
 

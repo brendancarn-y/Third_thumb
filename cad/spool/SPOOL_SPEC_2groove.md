@@ -33,7 +33,8 @@ The two faces must be parallel within about 0.05 mm, or the spool wobbles on the
 ## Measure before cutting
 1. Horn OD and thickness, bolt circle, and whether the centre screw head stands proud of the horn face.
 2. Depth of the horn's threaded holes, to confirm M3 x 10 engages at least 2 mm.
-3. Diameter of the line actually bought. If it's not about 0.5 mm, change the groove root so that root/2 + line/2 = 15.
+3. How far the horn's centre screw head stands above the horn face. It must be at most 2.0 mm, or it covers the anchor hole and leaves no room for the knot.
+4. Diameter of the line actually bought. If it's not about 0.5 mm, change the groove root so that root/2 + line/2 = 15.
 
 ## Order of work
 **Lathe (Argyle, Jan 4 to 7):**
@@ -45,7 +46,7 @@ The two faces must be parallel within about 0.05 mm, or the spool wobbles on the
 
 **Drill press (Argyle or McGill):**
 6. Seat the horn in the pocket, clamp, and spot all 4 holes through it. Drill Ø3.4, counterbore Ø6.0 x 3.2 from the outer face.
-7. Drill the two Ø1.5 anchor holes. Their angular position depends on the line guide layout (where each line leaves the spool), so this step can wait until that's drawn.
+7. Drill the two Ø1.5 anchor holes, each **midway between two bolt holes (45°)**. Within about 32° of a bolt they break into its hole or counterbore. Which of the four 45° positions to use depends on the line guide layout.
 
 **Stock:** about 35 mm of bar per spool including chuck grip and parting. Ask for 80 to 100 mm so you can make a second one if the first goes wrong.
 
